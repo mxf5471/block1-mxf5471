@@ -1,0 +1,36 @@
+Gaia DR3 Stellar Measurements Summary
+=====================================
+
+1. Nearest star in the file (largest positive parallax):
+   source_id      : 1605198298364601088
+   parallax       : 75.568876 mas (error: 0.015069 mas)
+   distance (pc)  : 13.2330 pc
+   distance (ly)  : 43.1601 ly
+
+2. Typical star (distance corresponding to the median parallax):
+   median parallax: 0.684868 mas
+   distance (pc)  : 1460.14 pc
+   distance (ly)  : 4762.32 ly
+
+3. Speed across the sky (example star with good parallax and ruwe < 1.4):
+   source_id          : 1605198298364601088
+   parallax           : 75.5689 +/- 0.0151 mas (d = 13.23 pc)
+   pmra, pmdec        : -191.4569, 247.9190 mas/yr
+   total proper motion: 313.2404 mas/yr
+   transverse speed   : 19.6497 km/s (across the sky)
+   radial_velocity    : 11.1677 km/s (along the line of sight)
+
+4. The trouble with parallax:
+   negative parallax (parallax < 0)                 : 466
+   missing parallax (NaN / none at all)             : 226
+   parallax smaller than error (parallax < error)   : 966
+
+Why you cannot just take distance = 1 / parallax for every star:
+First, Gaia parallaxes are reported in milliarcseconds (mas), not arcseconds,
+so even when inversion applies, d [pc] = 1000 / parallax [mas], not 1 / parallax.
+Second, stars with missing parallaxes have no value to invert, and stars with
+negative or zero parallaxes would produce unphysical negative or infinite distances.
+Negative measured parallaxes happen because distant stars have tiny true parallaxes
+and measurement noise can scatter the measured value below zero. Finally, whenever
+parallax is comparable to or smaller than parallax_error (low signal-to-noise),
+inverting 1/parallax is statistically biased and yields huge, asymmetric distance errors.

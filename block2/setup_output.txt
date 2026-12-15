@@ -1,0 +1,5 @@
+Python: 3.14.9 (/Users/maevefogarty/.gemini/antigravity/scratch/block1-mxf5471/.venv/bin/python)
+numpy: 2.5.5
+pandas: 3.1.2
+matplotlib: 3.11.2
+requests: 2.34.2

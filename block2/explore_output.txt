@@ -1,0 +1,41 @@
+File: data/gaia_physics1.csv
+Number of stars (rows): 44810
+Number of columns: 16
+
+Columns:
+   1. source_id
+   2. ra
+   3. dec
+   4. l
+   5. b
+   6. parallax
+   7. parallax_error
+   8. pmra
+   9. pmra_error
+  10. pmdec
+  11. pmdec_error
+  12. radial_velocity
+  13. radial_velocity_error
+  14. phot_g_mean_mag
+  15. bp_rp
+  16. ruwe
+
+Numerical Column Summary:
+Column                    Missing                    Min                 Median                    Max
+------------------------------------------------------------------------------------------------------
+source_id                       0        850236021522688  4224690142002164736.0    6917515734718201472
+ra                              0               0.016316                240.242                359.989
+dec                             0               -89.3261               -16.1152                89.3878
+l                               0             0.00550057                193.543                359.997
+b                               0               -88.9845               -1.48696                89.2906
+parallax                      226               -4.28512               0.684868                75.5689
+parallax_error                226             0.00797477              0.0202197               0.948081
+pmra                          226               -334.061               -2.07799                451.722
+pmra_error                    226             0.00444831              0.0204904                0.85499
+pmdec                         226               -565.336               -3.01983                 340.64
+pmdec_error                   226             0.00677842              0.0186618               0.837674
+radial_velocity                 0               -507.359               -3.79563                757.627
+radial_velocity_error           0               0.116698                3.25293                39.3221
+phot_g_mean_mag                 3                5.14459                14.1182                16.3278
+bp_rp                         122              -0.069694                 1.2923                 6.8742
+ruwe                          226               0.492559                1.01899                62.9178
