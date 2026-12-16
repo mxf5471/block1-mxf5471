@@ -433,3 +433,14 @@ Standing logging rule configured in `GEMINI.md` so every Block 2 prompt is recor
 
 **Files created or changed:**
 - `block2/prompts.md` (updated)
+
+---
+
+## Prompt 20 — 2026-12-15 19:11
+**User Prompt (word for word):**
+> so block 2 is complete?
+
+**Summary:** Checked every item on the Block 2 submission checklist and grading rubric (including all 4 `CHECK:` prompts, scripts, outputs, column documentation, plots, and GitHub push) and confirmed Block 2 is complete and synced to `origin/main`.
+
+**Files created or changed:**
+- `block2/prompts.md` (updated)
